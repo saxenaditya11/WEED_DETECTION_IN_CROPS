@@ -1,0 +1,20 @@
+# ─── Git LFS ──────────────────────────────────────────────
+# Track large binary files so they can be pushed to GitHub
+# (GitHub blocks files > 100 MB without LFS)
+
+# Model weight files
+*.weights filter=lfs diff=lfs merge=lfs -text
+models/*.pt filter=lfs diff=lfs merge=lfs -text
+
+# Test video files
+weeds_test/videotest/*.mov filter=lfs diff=lfs merge=lfs -text
+weeds_test/videotest/*.mp4 filter=lfs diff=lfs merge=lfs -text
+
+# Root model file
+yolo26n.pt filter=lfs diff=lfs merge=lfs -text
+
+# Screenshot
+screen.png filter=lfs diff=lfs merge=lfs -text
+
+# Test images (large JPGs)
+weeds_test/test/images/*.jpg filter=lfs diff=lfs merge=lfs -text

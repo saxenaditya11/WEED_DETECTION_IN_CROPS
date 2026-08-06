@@ -1,0 +1,18 @@
+# Core — latest stable stack (July 2026)
+ultralytics>=8.4.0        # ships YOLO26 (NMS-free, Jan 2026)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9   # required by FastAPI for file uploads
+pillow>=10.3.0
+opencv-python-headless>=4.8.0
+
+# torch/torchvision are pulled in automatically by ultralytics.
+# For NVIDIA GPUs install the CUDA build first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# Optional NVIDIA acceleration:
+#   tensorrt        # for export_tensorrt.py (.engine files)
+#
+# Optional segmentation refinement:
+#   YOLO26 already does instance segmentation with yolo26n-seg.pt.
+#   For SAM 2 masks:  the 'sam2' weights load via  YOLO("sam2_b.pt").

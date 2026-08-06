@@ -1,0 +1,17 @@
+# data.yaml — dataset configuration for YOLO26 training
+# Dataset: "Crop and Weed Detection" (sesame crop vs. weed), YOLO format.
+# Kaggle: ravirajsinh45/crop-and-weed-detection-data-with-bounding-boxes
+#
+# Expected folder layout after you run train/prepare_data.py:
+#   dataset/
+#     images/train/*.jpg   labels/train/*.txt
+#     images/val/*.jpg     labels/val/*.txt
+
+path: ./dataset
+train: images/train
+val: images/val
+
+# class ids must match the label .txt files (0 = crop, 1 = weed)
+names:
+  0: crop
+  1: weed
